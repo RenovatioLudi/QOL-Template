@@ -11,4 +11,4 @@ If NEI Rewrite is installed, the mod uses it. It runs fine without it.
 ## Building
 `tools/build.sh all` builds every version. The jars to test land in `dist/dev/`. `tools/build.sh 26.2` builds one.
 
-License: LGPL-3.0-or-later.
+License: MIT.
